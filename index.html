@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>田园作物群体编辑 · 方案比选</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #9fb6c9; }
+    #view { width: 100%; height: 100%; display: block; touch-action: none; outline: none; }
+    #sel-rect {
+      position: fixed; display: none; pointer-events: none; z-index: 20;
+      border: 1.5px dashed #ffdf6b; background: rgba(255, 223, 107, 0.12);
+    }
+    #title {
+      position: fixed; top: 10px; left: 50%; transform: translateX(-50%);
+      color: #fff; font: 600 14px/1.4 system-ui, "Microsoft YaHei", sans-serif;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55); letter-spacing: 2px; z-index: 10;
+      pointer-events: none; white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <div id="title">田园景观方案比选 · 作物群体编辑场景</div>
+  <param-panel></param-panel>
+  <stats-panel></stats-panel>
+  <tool-bar></tool-bar>
+  <div id="sel-rect"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
